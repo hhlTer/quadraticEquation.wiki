@@ -2,6 +2,8 @@ Welcome to the quadratic Equation wiki!
 
 Quadratic equation service.
 
+[version 1](https://github.com/hhlTer/quadraticEquation/tree/version1/src/main/java/quadratic)
+
 Developed as an interview task.
 
  functional:
