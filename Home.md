@@ -20,6 +20,6 @@ technologies:
  - jsp
  - ajax
  
-> (!) For database connection need to change `database.properties` file and set current `username` and `password`
+> (!) For database connection need to change `/src/main/resources/database.properties` file and set current `username` and `password`
 
 > (!) database and table will create automaticly
