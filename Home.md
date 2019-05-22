@@ -2,7 +2,7 @@ Welcome to the quadratic Equation wiki!
 
 Quadratic equation service.
 
-[version 1](https://github.com/hhlTer/quadraticEquation/tree/version1/src/main/java/quadratic)
+[project](https://github.com/hhlTer/quadraticEquation)
 
 Developed as an interview task.
 
@@ -12,6 +12,7 @@ Developed as an interview task.
 - relationship with database
 - UI service
 - calculating rational representation of fractional digits
+- jUnit tests
 
 technologies:
 
@@ -21,6 +22,7 @@ technologies:
  - hibernate
  - jsp
  - ajax
+ - jUnit
  
 > (!) For database connection need to change `/src/main/resources/database.properties` file and set current `username` and `password`
 
