@@ -11,7 +11,7 @@ Developed as an interview task.
 - calculating the quadratic equation
 - relationship with database
 - UI service
-- calculating rational representation of fractional digits
+- calculating rational representation of fractional numbers
 - jUnit tests
 
 technologies:
